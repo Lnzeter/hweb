@@ -126,7 +126,7 @@ a:active {
     padding: 1em;
     padding-left: 55px;
     border-radius: 20px; /* Ejercicio 2.2: R  edondear esquinas con 20px de radio */
-    /* Ejercicio 3.5: Margen de 1em arriba/abajo y 10% en los lados izquierdo y derecho */
+    /* Ejercicio 3.5: Margen   de 1em arriba/abajo y 10% en los lados izquierdo y derecho */
     margin: 1em 10%;
 }
 
