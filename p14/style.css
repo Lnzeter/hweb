@@ -1,6 +1,8 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
+    /* Ejercicio 3.1: Establecer el margen del body en 0 */
+    margin: 0;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
     background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
@@ -18,6 +20,10 @@ body {
 /* estilos de enlace */
 a:link {
     color: #C00;
+    color: #C00;
+    text-decoration: none; /* Ejercicio 2.4: Quita el subrayado por defecto */
+    border-bottom: 1px dotted; /* Ejercicio 2.5: Borde punteado inferior del mismo color del texto */
+    padding-bottom: 0.1em; /* Ejercicio 2.6: Relleno inferior proporcional para evitar que los elementos se encimen */
 }
 a:visited {
     color: #921A66;
@@ -35,16 +41,23 @@ a:active {
 /* estilos para la sección de introducción */
 #intro {
     text-align: center;
+    /* Ejercicio 3.2: Márgenes superior e inferior para el div de introducción */
+    margin-top: 2em;
+    margin-bottom: 1em;
 }
 #intro h2 {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
     color: #f26521;
+    /* Ejercicio 3.2: Margen superior negativo para acercar el eslogan al logotipo */
+    margin-top: -10px;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
+    /* Ejercicio 3.2: Margen de 1em alrededor del párrafo introductorio */
+    margin: 1em;
 }
 
 /* estilos para la navegación */
@@ -79,6 +92,10 @@ a:active {
 #products {
     background-color: #FFF;
     line-height: 1.5em;
+    padding: 1em; /* Ejercicio 1 */
+    border: 3px double #FFBC53; /* Ejercicio 2.1: Borde doble de color naranja claro */
+    /* Ejercicio 3.3: Margen de 1em a todo alrededor del div de productos */
+    margin: 1em;
 }
 #products h2 {
     font-size: 1.2em;
@@ -90,6 +107,12 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    /* Ejercicio 2.3: Bordes decorativos y relleno izquierdo */
+    border-top: 1px solid #F26521;
+    border-left: 3px solid #F26521;
+    padding-left: 1em;
+    /* Ejercicio 3.4: Espacio de 2.5em encima de los encabezados h3 */
+    margin-top: 2.5em;
 }
 
 /* estilos para el cuadro de testimonios */
@@ -102,6 +125,9 @@ a:active {
     /* Ejercicio 1: 1em alrededor y 55px específicos a la izquierda */
     padding: 1em;
     padding-left: 55px;
+    border-radius: 20px; /* Ejercicio 2.2: R  edondear esquinas con 20px de radio */
+    /* Ejercicio 3.5: Margen de 1em arriba/abajo y 10% en los lados izquierdo y derecho */
+    margin: 1em 10%;
 }
 
 #testimonials h2 {
