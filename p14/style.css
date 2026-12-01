@@ -1,0 +1,125 @@
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 100%;
+
+    /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
+    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
+    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
+    background-repeat: repeat-x;
+    background-color: #fdf9bd; /* Navegadores antiguos */
+}
+
+
+/* estilos de enlace */
+a:link {
+    color: #C00;
+}
+a:visited {
+    color: #921A66;
+}
+a:focus {
+    color: #921A66;
+}
+a:hover {
+    color: #921A66;
+}
+a:active {
+    color:#F00;
+}
+
+/* estilos para la sección de introducción */
+#intro {
+    text-align: center;
+}
+#intro h2 {
+    font-size: 1.2em;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    color: #f26521;
+}
+#intro p {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+/* estilos para la navegación */
+#nav {
+    background-color: #751c54;
+}
+#nav ul {
+    list-style:none;
+} 
+#nav ul li {
+    font-weight: normal;
+    text-transform: uppercase;
+}
+#nav ul a:link {
+    color: #fff;
+}
+#nav ul a:visited {
+    color: #fff;
+}
+#nav ul a:focus {
+    color:#FC6
+}
+#nav ul a:hover {
+    color: #fc6;
+}
+#nav ul a:active {
+    color:#F00;
+}
+
+/* estilos para la sección de productos */
+
+#products {
+    background-color: #FFF;
+    line-height: 1.5em;
+}
+#products h2 {
+    font-size: 1.2em;
+    color: #ac267b;
+    text-align: center;
+    text-transform: uppercase;
+}
+#products h3 {
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #F26521;
+}
+
+/* estilos para el cuadro de testimonios */
+
+#testimonials {
+    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    font-size: .875em;
+    line-height: 1.5;
+    color: #633;
+    /* Ejercicio 1: 1em alrededor y 55px específicos a la izquierda */
+    padding: 1em;
+    padding-left: 55px;
+}
+
+#testimonials h2 {
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #F26521;
+    letter-spacing: 3px;
+}
+
+
+/* estilos varios */
+
+em { 
+    color: #F26521;
+}
+
+p#copyright {
+    color:#663333; 
+    font-size: .8em;
+    text-align: center;
+}
