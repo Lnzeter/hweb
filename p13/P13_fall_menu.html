@@ -6,91 +6,82 @@
   <link href='http://fonts.googleapis.com/css?family=Marko+One' rel='stylesheet' type='text/css'>
   <style>
     body {
-      body {
       font-family: Verdana, sans-serif;
       font-size: 100%;
-      background-color: hsl(180, 60%, 83%);
-      background-image: url(images/blackgoose.png);
-      background-repeat: no-repeat;
-      background-position: center 100px;
-    }
-
+      /* Agregamos márgenes laterales para que la página y el encabezado no ocupen todo el ancho de la pantalla */
+      margin: 0 15% 0;
+      background: hsl(180, 60%, 83%) url(images/blackgoose.png) no-repeat center 100px fixed;
     }
     p, dl {
       font-size: .875em;
     }
-
     h2 {
       font-size: 1em;
       color: rgb(204, 102, 0);
     }
-
     dt {
       font-weight: bold;
     }
-
     strong {
       font-style: italic;
     }
-
     dt strong {
       color: maroon;
     }
-
     #header {
       padding: 3em 1em 2em 1em;
       text-align: center;
-      background-color: rgba(255, 255, 255, 0.5);
-      /* Ejercicio 3: Imagen de fondo para el encabezado y repetición horizontal */
-      background-image: url(images/purpledot.png);
-      background-repeat: repeat-x;
-      background-position: center top;
+      /* Múltiples fondos: puntos a la izquierda y derecha, silueta del ganso y fondo blanco semi-transparente (50%) */
+      background: 
+        url(images/purpledot.png) left repeat-y,
+        url(images/purpledot.png) right repeat-y,
+        url(images/gooseshadow.png) 90% bottom no-repeat,
+        rgba(255, 255, 255, 0.5);
     }
-
     #info {
       color: teal;
     }
-
     #info p {
       font-style: italic;
     }
-
     a {
       text-decoration: none;
       color: #993399;
     }
-
     a:visited {
       color: #937393;
     }
-
     a:hover, a:focus {
       color: #C700F2;
       background-color: #FFF;
     }
-
     a:active {
       color: #FF00FF;
       background-color: #FFF;
     }
-
     .price {
       font-family: Georgia, serif;
       font-style: italic;
       color: gray;
     }
-
     p.warning, sup {
       font-size: small;
       color: red;
     }
-
     .label {
       font-weight: bold;
       font-variant: small-caps;
       font-style: normal;
     }
-    
+    h1 {
+      font: bold 1.5em "Marko One", Georgia, serif;
+      color: #993399;
+    }
+    ul {
+      list-style-type: none;
+      margin: 1em 0 0 0;
+      padding: 0;
+    }
   </style>
 </head>
 
@@ -126,7 +117,7 @@
         <p>¡Grandes y audaces sabores están en juego este otoño! Permítanos ayudarlo a encontrar el vino perfecto.</p>
         <dl>
             <dt class="newitem">Pollo asado a las brasas con plátanos fritos &mdash; <strong>¡nuevo!</strong></dt>
-            <dd>Pollo de  rancho asado a fuego lento, condimentado con salsa picante y salsa Jerk, y servido con tostones de plátanos fritos y mango fresco. <strong>Muy picante.</strong> <span class="price">$249.95</span></dd>
+            <dd>Pollo de rancho asado a fuego lento, condimentado con salsa picante y salsa Jerk, y servido con tostones de plátanos fritos y mango fresco. <strong>Muy picante.</strong> <span class="price">$249.95</span></dd>
   
             <dt>Brochetas de camarones adobados con salsa de cacahuate</dt>
             <dd>Brochetas de camarón marinados con zumo de limón, ajo, y salsa de pescado, asados a la parrilla. Servidos con salsa picante de cacahuate y arroz jazmín. <span class="price">$259.95</span></dd>
@@ -171,3 +162,6 @@
     </div>
   </body>
 </html>
+
+
+
