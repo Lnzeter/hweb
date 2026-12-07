@@ -24,6 +24,26 @@ function validarNombre() {
     mostrarError('error-name', '');
     return true;
 }
+// b. E-mail: no debe quedar vacío, formato válido y máximo 50 caracteres
+function validarEmail() {
+    let email = document.getElementById('form-email').value.trim();
+    let regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (email === "") {
+        mostrarError('error-email', 'La dirección de E-mail no debe quedar vacía.');
+        return false;
+    }
+    if (email.length > 50) {
+        mostrarError('error-email', 'El E-mail no debe exceder los 50 caracteres.');
+        return false;
+    }
+    if (!regexEmail.test(email)) {
+        mostrarError('error-email', 'Ingresa un formato de E-mail válido.');
+        return false;
+    }
+    mostrarError('error-email', '');
+    return true;
+}
 
 
 // --- EVENTOS onBlur y onFocus (Punto 4) ---
