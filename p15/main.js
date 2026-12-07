@@ -80,7 +80,16 @@ function validarColor() {
     mostrarError('error-color', '');
     return true;
 }
-
+// f. Características: debe seleccionarse al menos una opción
+function validarCaracteristicas() {
+    let caracteristicas = document.querySelectorAll('input[name="features[]"]:checked');
+    if (caracteristicas.length === 0) {
+        mostrarError('error-features', 'Debes seleccionar al menos una característica.');
+        return false;
+    }
+    mostrarError('error-features', '');
+    return true;
+}
 // --- EVENTOS onBlur y onFocus (Punto 4) ---
 const inputNombre = document.getElementById('form-name');
 const inputEmail = document.getElementById('form-email');
