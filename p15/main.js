@@ -44,6 +44,22 @@ function validarEmail() {
     mostrarError('error-email', '');
     return true;
 }
+// c. Número Telefónico: no debe quedar vacío y exactamente 10 dígitos numéricos
+function validarTelefono() {
+    let telefono = document.getElementById('form-tel').value.trim();
+    let regexTel = /^\d{10}$/;
+
+    if (telefono === "") {
+        mostrarError('error-tel', 'El número telefónico no debe quedar vacío.');
+        return false;
+    }
+    if (!regexTel.test(telefono)) {
+        mostrarError('error-tel', 'El número telefónico debe contener exactamente 10 dígitos.');
+        return false;
+    }
+    mostrarError('error-tel', '');
+    return true;
+}
 
 
 // --- EVENTOS onBlur y onFocus (Punto 4) ---
