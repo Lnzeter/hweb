@@ -60,6 +60,16 @@ function validarTelefono() {
     mostrarError('error-tel', '');
     return true;
 }
+// d. Mis tenis son tan feos porque...: opcional, máximo 250 caracteres
+function validarHistoria() {
+    let historia = document.getElementById('form-story').value;
+    if (historia.length > 250) {
+        mostrarError('error-story', 'La descripción no puede superar los 250 caracteres (actuales: ' + historia.length + ').');
+        return false;
+    }
+    mostrarError('error-story', '');
+    return true;
+}
 
 
 // --- EVENTOS onBlur y onFocus (Punto 4) ---
