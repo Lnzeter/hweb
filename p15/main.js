@@ -90,6 +90,16 @@ function validarCaracteristicas() {
     mostrarError('error-features', '');
     return true;
 }
+// g. Talla: agregar una opción que diga "seleccionar" y no puede enviarse sin haber seleccionado alguna talla numérica
+function validarTalla() {
+    let talla = document.getElementById('form-size').value;
+    if (talla === "" || talla === "Seleccionar") {
+        mostrarError('error-size', 'Debes seleccionar una talla numérica.');
+        return false;
+    }
+    mostrarError('error-size', '');
+    return true;
+}
 // --- EVENTOS onBlur y onFocus (Punto 4) ---
 const inputNombre = document.getElementById('form-name');
 const inputEmail = document.getElementById('form-email');
