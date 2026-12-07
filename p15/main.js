@@ -70,7 +70,16 @@ function validarHistoria() {
     mostrarError('error-story', '');
     return true;
 }
-
+// e. Color: debe estar seleccionado uno por defecto
+function validarColor() {
+    let colorSeleccionado = document.querySelector('input[name="color"]:checked');
+    if (!colorSeleccionado) {
+        mostrarError('error-color', 'Debes seleccionar un color.');
+        return false;
+    }
+    mostrarError('error-color', '');
+    return true;
+}
 
 // --- EVENTOS onBlur y onFocus (Punto 4) ---
 const inputNombre = document.getElementById('form-name');
